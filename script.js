@@ -51,7 +51,7 @@ var arrayRollNum = [];
 
 function submit() {
     if (email.value == "") {
-       emailError.innerText = "Enter Your Email Adress";
+        emailError.innerText = "Enter Your Email Adress";
         emailError.style.color = "red";
     } else if (!email.value.includes("@")) {
         emailError.innerText = "Please Enter Valid Email";
